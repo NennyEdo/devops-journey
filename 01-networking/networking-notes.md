@@ -54,7 +54,6 @@ e.g of ipv4 [192.178.223.101]
 ### How can computer read and understand IP
 - Computing device uses Binary numbering system in zeros and one (01001101010)
 
-
 ## Lab 1: ping and tracert
 
 - Hop 1: 192.168.0.1 (home router), ~2 ms
