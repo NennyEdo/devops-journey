@@ -56,9 +56,3 @@ e.g of ipv4 [192.178.223.101]
 
 ## Lab 1: ping and tracert
 
-- Hop 1: 192.168.0.1 (home router), ~2 ms
-- Hop 2: timed out (router not answering probes)
-- Hop 3: 10.10.25.73 (private IP, likely ISP), ~20 ms
-- Biggest jump: hop 2 to 3, where traffic leaves my home network
-- Lesson: `*` means no reply to the probe, not necessarily a broken connection
-
