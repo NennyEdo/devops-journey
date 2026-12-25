@@ -1,7 +1,22 @@
-# Day 1: Quick project demo by instructor
-**** 
-**Recording:** [Day 1 class recording](https://drive.google.com/file/d/1Z8TS8cM1oiw6e7F_oyw4z1JUw2PFLjv4/view?usp=drivesdk)
+# Class recordings
 
-# Task 1: Create AWS free account
+**Shared folder:** [Click here](https://drive.google.com/drive/folders/YOUR-FOLDER-ID)
 
-[Go to] (https://signin.aws.amazon.com/signup?request_type=builderId)
+---
+
+## Sessions
+
+**Day 1:** Quick project demo with tutor
+
+---
+
+## Task 1: Create AWS free account
+
+[Go to AWS sign-up](https://signin.aws.amazon.com/signup?request_type=builderId)
+
+### Steps 
+1. 
+2. 
+
+### What broke and how I fixed it
+-
