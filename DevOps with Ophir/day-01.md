@@ -1,6 +1,6 @@
 # Class recordings
 
-**Shared folder:** [Click here](https://drive.google.com/drive/folders/YOUR-FOLDER-ID)
+**Shared folder:** [Click here](https://drive.google.com/drive/folders/1y9xdtJAYvyoYgvo8VXo4qdfAuUPss9LA)
 
 ---
 
